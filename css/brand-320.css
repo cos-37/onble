@@ -1,0 +1,10 @@
+@media (max-width:320px){
+    .brand-banner h1{
+        font-size: 38px;
+    }
+    .story section {
+        margin-bottom: var(--space-2x-large);
+        display:block;
+        gap: var(--space-normal);
+    }
+}

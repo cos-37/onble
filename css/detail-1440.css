@@ -1,0 +1,31 @@
+@media (max-width:1440px){
+    .detail-1{
+        margin: 9rem auto var(--space-3x-large) ;
+    }
+    .thumb-small-list > li{
+        width: 116px;
+        height: 116px;
+    }
+    .sticky-menu{
+    top: 95px;
+    }
+    .info-list .info-list-1{
+        flex: 4;
+    }
+    .info-list .info-list-2{
+        flex: 8;
+    }
+    .list-review>li{
+        flex-direction: column;
+    }
+    .list-review-1{
+        width: auto;
+    }
+    .list-review-2{
+        width: auto;
+    }
+    .review-track li{
+        width: 370px;
+        aspect-ratio: 1/1;    
+    }
+}

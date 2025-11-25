@@ -1,0 +1,16 @@
+@media (max-width:768px){
+    .banner-product{
+    margin-top: 0px;
+    width: 100%;
+    height: 450px;
+    object-fit: contain;
+    }
+   .event-ul{
+    grid-template-columns: repeat(2,minmax(80px,1fr));
+    } 
+}
+@media (max-width:768px){
+   .event-ul{
+    grid-template-columns: repeat(1,minmax(80px,1fr));
+    } 
+}

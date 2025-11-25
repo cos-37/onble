@@ -1,0 +1,9 @@
+@media (max-width:1024px){
+    .pc-slider{display: none;}
+    .mobile-slider{display: none;}
+    .tab-slider{display: block;}
+
+    .news-list li a{
+    max-width: 300px;
+}
+}

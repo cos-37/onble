@@ -1,0 +1,20 @@
+@media (max-width:1440px){
+    .brand-banner{
+        
+    }
+    .brand-txt h1{
+    font-size: 60px;
+    }
+    .brand-txt{
+    flex: 6;
+    }
+    .brand-img{
+    flex: 3;
+    }
+    .common-frame .mini{
+        aspect-ratio: 430/430;
+        flex: 7;
+        object-fit: cover;
+    }
+
+}

@@ -1,0 +1,35 @@
+@media (max-width:768px){
+    .brand-banner{
+        flex-direction: column;
+        text-align: center;
+        gap: var(--space-x-large);
+    }
+    .brand-banner h1{
+        font-size: 45px;
+    }
+    .brand-img img{
+        width: 100%;
+        aspect-ratio:  365/222;
+        object-fit: cover;
+    }
+    .common-frame .mini{
+        width: 100%;
+        aspect-ratio: 464/222;
+    }
+    .story section {
+        margin-bottom: var(--space-2x-large);
+        display:block;
+        gap: var(--space-normal);
+    }
+    .story section {
+        margin-bottom: var(--space-2x-large);
+        display: flex;
+        gap: var(--space-normal);
+        flex-direction: column;
+    }
+    .txt-story {
+    flex: 588;
+    padding-left: 0rem;
+    padding-top: 2rem;
+}
+}
